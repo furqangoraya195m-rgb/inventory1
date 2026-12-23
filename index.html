@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#082953">\n<meta name="mobile-web-app-capable" content="yes">\n<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="apple-mobile-web-app-title" content="Inventory">\n<link rel="apple-touch-icon" href="./icon-192.png"><link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./style.css"><title>Inventory Management System</title>
+</head><body>
+<div id="login" class="login"><h1>Inventory Management</h1><p>Online login is required once; cached data then works offline.</p>
+<input id="pin" type="password" inputmode="numeric" maxlength="6" placeholder="6-digit PIN"><button id="loginBtn">Login</button><p id="loginMsg"></p></div>
+<div id="app" hidden>
+<header><strong>INVENTORY MANAGEMENT SYSTEM</strong><span id="net">●</span><button id="installBtn" hidden>Install App</button><button id="syncAll">Upload / Download Data</button></header>
+<nav id="nav"></nav><main id="view"></main>
+</div>
+<script src="./app.js"></script></body></html>
